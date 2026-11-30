@@ -1,1 +1,65 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Graham Davies’s cybersecurity portfolio, featuring networking and security projects and a Windows access-control lab.">
+  <title>Graham Davies | Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="shell masthead">
+    <a class="name" href="./">Graham Davies</a>
+    <nav aria-label="Profiles">
+      <a href="https://github.com/g5live">GitHub</a>
+      <a href="https://www.linkedin.com/in/g5live/">LinkedIn</a>
+    </nav>
+  </header>
 
+  <main class="shell">
+    <section class="hero" aria-labelledby="welcome">
+      <div>
+        <h1 id="welcome">Cybersecurity <span>portfolio</span></h1>
+        <p>Welcome. I’m moving into security, networking and testing after running multi-site hospitality venues. I’m studying for Security+ and CCNA and applying what I learn in small tools and repeatable home labs.</p>
+      </div>
+      <img src="assets/g5live.svg" width="896" height="660" alt="G5LIVE — Build, Understand, Apply">
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Core projects</h2>
+      <div class="projects">
+        <article class="card">
+          <h3><a href="https://github.com/g5live/subnet-calculator">Subnet Calculator</a></h3>
+          <p>A browser tool for practising IPv4 and IPv6 subnetting. It shows the working behind the network, prefix and address range.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/g5live/cyber-skills-pathway">Cyber Skills Pathway</a></h3>
+          <p>A local learning app that maps practice to Security+ and CCNA objectives, records evidence and brings questions back for delayed recall.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/g5live/recon-helper">Recon Helper</a></h3>
+          <p>A Python tool for comparing saved lab reports. It distinguishes a changed observation from a refusal or a port that wasn’t observed.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="featured" aria-labelledby="featured">
+      <div>
+        <p class="eyebrow">Featured project</p>
+        <h2 id="featured">WinE access handover</h2>
+        <p>I built a Windows lab to examine how share and NTFS permissions interact. In the room verification, I checked that the incoming team gained read access, the outgoing team lost it, and the reset restored the starting access.</p>
+        <a class="project-link" href="https://github.com/g5live/cybersecurity-labs/tree/main/G5Labs/WinE">View the WinE lab on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <table>
+        <caption>Read access to both handover folders</caption>
+        <thead><tr><th scope="col">Stage</th><th scope="col">Operations</th><th scope="col">Review</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Before</th><td class="allowed">Allowed</td><td>Denied</td></tr>
+          <tr><th scope="row">After handover</th><td>Denied</td><td class="allowed">Allowed</td></tr>
+          <tr><th scope="row">After reset</th><td class="allowed">Allowed</td><td>Denied</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
